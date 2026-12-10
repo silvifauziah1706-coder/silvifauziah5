@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan Web</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"> 
+    
+<style>
+ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #151515;
+    background-color: rgba(188, 215, 255, 0.427);
+}
+.kepala {
+    color: rgb(241, 243, 245);
+    text-align: center;
+    padding: 20px;
+    font-size: 17px;
+    background-color: rgb(35, 75, 120);
+    margin-bottom: 10px;
+}
+.menu {
+    background-color: rgb(226, 245, 220);
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+.menu a {
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: rgb(21, 21, 129);
+    color: white;
+}
+.samping {
+    float: left;
+    width: 30%;
+    min-height: 400px;
+    padding: 20px;
+    background-color: rgb(215, 235, 248);
+    border: 1px solid #ddd;
+    margin-right: 1%;
+    margin-bottom: 15px;
+}
+
+.samping h3 {
+    text-align: center;
+    color: white;
+    background-color: rgb(21, 21, 129);
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+    .samping .profil {
+    display: block;
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #dce8f5;
+    margin: 0 auto 15px;
+}
+
+.samping p {
+    text-align: justify;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #333;
+}
+.tengah {
+
+ float: left;
+    width: 50%;
+    min-height: 400px;
+    padding: 25px;
+    background-color: rgb(215, 235, 248);
+    border: 1px solid #ddd;
+    margin-bottom: 15px;
+}
+
+.tengah h3 {
+    color: rgb(21, 21, 129);
+    font-size: 22px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #dce8f5;
+    padding-bottom: 10px;
+}
+
+.tengah p {
+    text-align: justify;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #333;
+}
+.kaki {
+    clear: both;
+    width: 100%;
+    min-height: 150px;
+    padding: 30px;
+    background-color: rgb(21, 21, 129);
+    color: white;
+    text-align: center;
+    margin-bottom: 10px;
+}
+@media screen and (max-width: 576px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .menu ul {
+        flex-wrap: wrap;
+    }
+
+    .samping {
+        float: none;
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .tengah {
+        float: none;
+        width: 100%;
+}
+@media screen and (min-width: 577px) and (max-width: 900px) {
+
+    .samping {
+        width: 35%;
+    }
+
+    .tengah {
+        width: 64%;
+    }
+
+</style>
+
+    </style>
+    <body>
+    <div class="kepala">
+        <h1>Welcome to My Personal Website</h1>
+    </div>
+    <div class="menu">
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Profil</a></li>
+            <li><a href="#">Artikel</a></li>
+            <li><a href="#">Porto</a></li>
+            <li><a href="#">Kontak</a></li>
+        </ul>
+    </div>
+    <div class="samping" data-aos="zoom-in-right">
+        <h3>About Me</h3>
+
+        <img src="silvi fauziah img.jpeg" class="profil">
+
+        <p>
+            Halo! Nama saya Silvi Fauziah.
+            Saya merupakan mahasiswa semester 3 dari prodi PTIK.
+            Website ini dibuat untuk memperkenalkan
+            diri dan berbagi informasi.
+        </p>
+    </div>
+    <div class="tengah">
+        <h3>My Profile</h3>
+
+        <h2>Welcome to My Website!</h2>
+
+        <p>
+            Selamat datang di website pribadi saya.
+            Di sini kamu bisa mengenal saya lebih dekat,
+            melihat aktivitas, dan membagi informasi mengenai saya.
+        </p>
+    </div>
+    <div class="kaki">
+        <h3>Thank You for Visiting!</h3>
+        <p>Copyright &copy; 2026 Silvi Fauziah.</p>
+        <p>Personal Website | PTIK Student</p>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>
